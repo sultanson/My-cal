@@ -1,0 +1,81 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(-225deg, #FF057C 0%, #7C64D5 48%, #4CC3FF 100%);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to top, #d5dee7 0%, #ffafbd 0%, #c9ffbf00 100%);
+    padding: 20px;
+    border-radius: 40px;
+    box-shadow: black 5px 5px 50px;
+}
+
+.calculation table {
+    height: 500px;
+    width: 400px;
+    font-size: 40px;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+/* Display cell */
+.display-cell {
+    text-align: right;
+    padding: 10px 15px 6px 15px;
+}
+
+.calc-expression {
+    display: block;
+    min-height: 26px;
+    font-size: 28px;
+    color: rgba(0, 0, 0, );
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.calc-result {
+    display: block;
+    height: 58px;
+    font-size: 42px;
+    font-weight: 600;
+    color: #111;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 58px;
+}
+
+/* Buttons */
+.calculation tbody td {
+    padding: 20px;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 40px;
+}
+
+.calculation tbody td:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+    font-size: 50px;
+}
